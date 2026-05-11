@@ -34,4 +34,4 @@
 ### Notes
 
 - **[[Notes]]** — 設計・運用・調査メモ
-  - Reports: [[Notes/Reports/Evaluation-v0.4-and-Roadmap|Evaluation v0.4 and Roadmap]]
+  - Reports: [[Evaluation-v0.4-and-Roadmap|Evaluation v0.4 and Roadmap]]
