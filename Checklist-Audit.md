@@ -29,7 +29,7 @@
    - `bug_report.yml` が Discussions を案内しているが、Discussions は無効。 / `bug_report.yml` points to Discussions, which is disabled.
 2. **アクセシビリティの不足 / Accessibility gaps**
    - Spinner に `prefers-reduced-motion` の対策がない。 / Spinner has no `prefers-reduced-motion` handling.
-   - Callout・Badge・Avatar にコントラスト比の自動テストがない。 / No automated contrast tests for Callout, Badge and Avatar.
+   - コントラスト比は axe を使う VRT が検査している。ただし Callout と Badge の VRT は、一部のストーリーで `color-contrast` のルールを個別に外している（外した範囲の棚卸しは別件）。 / Contrast is checked by the axe-based VRT, but the Callout and Badge VRTs disable the `color-contrast` rule for some stories (auditing that scope is a separate matter).
    - Toast の閉じるボタンの `aria-label="Close"` が直書き。フォーカス中にタイマーを止める処理も `Toast.tsx` にない。 / Toast hard-codes `aria-label="Close"`, and `Toast.tsx` does not pause the timer on focus.
    - Radio・Switch・Tabs・Dialog・Tooltip のキーボード操作は Radix 任せで、専用テストがない。 / Keyboard behavior of Radio, Switch, Tabs, Dialog and Tooltip relies on Radix defaults, with no dedicated tests.
 3. **コンポーネントの機能不足 / Missing component features**

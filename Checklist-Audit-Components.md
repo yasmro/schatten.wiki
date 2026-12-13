@@ -40,8 +40,8 @@
 
 - **日本語**: アラートは、役割に応じて見た目を区別することが重要である。役割の区別に背景色を使う場合は、アラート内のコンテンツとの間に十分なコントラスト比を確保する。
 - **English**: It's crucial to differentiate the alert's visual appearance based on its role. If you're using background colors for role differentiation, ensure there's enough contrast ratio with the content displayed inside the alert.
-- **調査結果**: `lv1/Callout/Callout.tsx` に variant 5種（neutral/success/error/warning/info）と appearance（subtle/solid）があり、`lv1/Callout/Callout.css`・stories・VRT がある。コントラスト比を検証するテストは見つからなかった。
-- **Finding**: `lv1/Callout/Callout.tsx` has five variants (neutral/success/error/warning/info) and appearances (subtle/solid), with `lv1/Callout/Callout.css`, stories, and VRT. No test verifying contrast ratios was found.
+- **調査結果**: `lv1/Callout/Callout.tsx` に variant 5種（neutral/success/error/warning/info）と appearance（subtle/solid）があり、`lv1/Callout/Callout.css`・stories・VRT がある。コントラスト比は、`@axe-core/playwright` を使う VRT（#147）が検査している。ただし `lv1/Callout/Callout.vrt.spec.ts` は、一部のストーリーで `color-contrast` のルールを個別に外している。
+- **Finding**: `lv1/Callout/Callout.tsx` has five variants (neutral/success/error/warning/info) and appearances (subtle/solid), with `lv1/Callout/Callout.css`, stories, and VRT. Contrast is checked by the `@axe-core/playwright` VRT (#147), but `lv1/Callout/Callout.vrt.spec.ts` disables the `color-contrast` rule for some stories.
 
 ### タイトルへの対応 / Title support — ○ 満たす / Met
 
@@ -105,8 +105,8 @@
 
 - **日本語**: 画像なしで使う場合は、アバターの形に背景色を適用する。アイコンとテキストが背景に対して、WCAG AA 基準のコントラスト比を満たすようにする。
 - **English**: A background color should be applied to the avatar shape when used without an image. Make sure that icons and text have enough contrast ratio with the background according to the WCAG AA standard.
-- **調査結果**: `lv1/Avatar/Avatar.css` でフォールバックに背景色を付け、文字色は WCAG AA を満たす前景色にしたとコメントにある。コントラスト比の自動テストは見つからなかった。
-- **Finding**: A comment in `lv1/Avatar/Avatar.css` says the fallback gets a background color and the text uses a foreground color that meets WCAG AA. No automated test for contrast ratios was found.
+- **調査結果**: `lv1/Avatar/Avatar.css` でフォールバックに背景色を付け、文字色は WCAG AA を満たす前景色にしたとコメントにある。コントラスト比は、axe を使う VRT が検査している。
+- **Finding**: A comment in `lv1/Avatar/Avatar.css` says the fallback gets a background color and the text uses a foreground color that meets WCAG AA. Contrast is checked by the axe-based VRT.
 
 ### 形状 / Shape — × 不足 / Missing
 
@@ -135,8 +135,8 @@
 
 - **日本語**: バッジは、プロダクト内でさまざまな役割を持つ。役割ごとに色をあらかじめ定めると、ユーザーが意味を理解しやすい。色を変えるときは、テキストが背景に対して WCAG AA 基準のコントラスト比を満たすようにする。
 - **English**: Badges may play various roles in your product, and having a predefined color for each role should help users understand their meaning. When changing colors, make sure the text has enough contrast ratio with the background according to the WCAG AA standard.
-- **調査結果**: `lv1/Badge/Badge.tsx` の variant 5種。`lv1/Badge/Badge.css`・stories・VRT がある。コントラスト比の自動テストは見つからなかった。
-- **Finding**: Five variants in `lv1/Badge/Badge.tsx`, with `lv1/Badge/Badge.css`, stories, and VRT. No automated test for contrast ratios was found.
+- **調査結果**: `lv1/Badge/Badge.tsx` の variant 5種。`lv1/Badge/Badge.css`・stories・VRT がある。コントラスト比は、axe を使う VRT が検査している。ただし `lv1/Badge/Badge.vrt.spec.ts` は、一部のストーリーで `color-contrast` のルールを個別に外している。
+- **Finding**: Five variants in `lv1/Badge/Badge.tsx`, with `lv1/Badge/Badge.css`, stories, and VRT. Contrast is checked by the axe-based VRT, but `lv1/Badge/Badge.vrt.spec.ts` disables the `color-contrast` rule for some stories.
 
 ### バリアント / Variants — ○ 満たす / Met
 
