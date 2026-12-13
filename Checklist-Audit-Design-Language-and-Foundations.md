@@ -1,6 +1,6 @@
 # デザイン言語と基礎 / Design language and Foundations
 
-[[Checklist-Audit|← 概要 / Overview]]
+[[← 概要 / Overview|Checklist-Audit]]
 
 判定の件数 / Verdict counts: ○ 14 · △ 14 · × 7 · 対象外 1 · 該当なし 0（36 項目 / items）
 

@@ -45,6 +45,6 @@
 
 ## 項目別の結果 / Results by item
 
-- [[Checklist-Audit-Design-Language-and-Foundations|デザイン言語と基礎 / Design language and Foundations]]（36）
-- [[Checklist-Audit-Components|コンポーネント / Components]]（168）
-- [[Checklist-Audit-Maintenance|運用 / Maintenance]]（28）
+- [[デザイン言語と基礎 / Design language and Foundations|Checklist-Audit-Design-Language-and-Foundations]]（36）
+- [[コンポーネント / Components|Checklist-Audit-Components]]（168）
+- [[運用 / Maintenance|Checklist-Audit-Maintenance]]（28）

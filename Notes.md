@@ -11,7 +11,7 @@ DS の状態を時系列で記録した評価・調査レポート。
   - 計画: Phase 1〜5 (v0.5.0 〜 v1.0.0) の minor 単位スプリント分割
   - 進捗 track: [Project: Schatten](https://github.com/users/yasmro/projects/2)
 
-- [[Checklist-Audit|Checklist Audit 2026-12]] — Design System Checklist 全232項目に照らした充足状況（日英併記） / Status against all 232 items of the Design System Checklist (bilingual)
+- [[Checklist Audit 2026-12|Checklist-Audit]] — Design System Checklist 全232項目に照らした充足状況（日英併記） / Status against all 232 items of the Design System Checklist (bilingual)
 
 ## ナビゲーション
 

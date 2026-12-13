@@ -1,6 +1,6 @@
 # コンポーネント / Components
 
-[[Checklist-Audit|← 概要 / Overview]]
+[[← 概要 / Overview|Checklist-Audit]]
 
 判定の件数 / Verdict counts: ○ 100 · △ 19 · × 18 · 対象外 0 · 該当なし 31（168 項目 / items）
 

@@ -21,7 +21,7 @@
   - **Reports**
     - [[Evaluation-v0.4-and-Roadmap|Evaluation v0.4 and Roadmap]]
     - [[Evaluation-v0.13-Three-Perspectives|Evaluation v0.13 (3視点)]]
-    - [[Checklist-Audit|Checklist Audit 2026-12 (日英)]]
-      - [[Checklist-Audit-Design-Language-and-Foundations|Design language / Foundations]]
-      - [[Checklist-Audit-Components|Components]]
-      - [[Checklist-Audit-Maintenance|Maintenance]]
+    - [[Checklist Audit 2026-12 (日英)|Checklist-Audit]]
+      - [[Design language / Foundations|Checklist-Audit-Design-Language-and-Foundations]]
+      - [[Components|Checklist-Audit-Components]]
+      - [[Maintenance|Checklist-Audit-Maintenance]]

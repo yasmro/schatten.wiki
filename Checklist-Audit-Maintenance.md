@@ -1,6 +1,6 @@
 # 運用 / Maintenance
 
-[[Checklist-Audit|← 概要 / Overview]]
+[[← 概要 / Overview|Checklist-Audit]]
 
 判定の件数 / Verdict counts: ○ 8 · △ 11 · × 9 · 対象外 0 · 該当なし 0（28 項目 / items）
 
